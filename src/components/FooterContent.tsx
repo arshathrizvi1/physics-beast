@@ -128,7 +128,20 @@ export default function FooterContent() {
           transition={{ duration: 1.5, ease: "easeInOut" }}
         />
         <div className="text-center text-sm text-muted-foreground">
-&copy; {new Date().getFullYear()} Brilliant Academy. All rights reserved. </div><div className="flex flex-wrap items-center justify-center gap-4 text-xs mt-2"><Link href="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link><Link href="/terms" className="hover:text-primary transition-colors">Terms & Conditions</Link><Link href="/return-policy" className="hover:text-primary transition-colors">Return Policy</Link><Link href="/cookie-policy" className="hover:text-primary transition-colors">Cookie Policy</Link>
+&copy; {new Date().getFullYear()} Brilliant Academy. All rights reserved.{" "}
+          <span className="inline-block sm:ml-2 text-xs">
+            Engineered by{" "}
+            <a
+              href="https://devnivo.shop/web-development-company-sri-lanka"
+              target="_blank"
+              rel="noopener"
+              title="Devnivo — Web Development Company Sri Lanka"
+              className="font-semibold text-primary hover:underline"
+            >
+              Devnivo — Web Development Sri Lanka
+            </a>
+          </span>
+        </div><div className="flex flex-wrap items-center justify-center gap-4 text-xs mt-2"><Link href="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link><Link href="/terms" className="hover:text-primary transition-colors">Terms & Conditions</Link><Link href="/return-policy" className="hover:text-primary transition-colors">Return Policy</Link><Link href="/cookie-policy" className="hover:text-primary transition-colors">Cookie Policy</Link>
         </div>
       </div>
     </div>
