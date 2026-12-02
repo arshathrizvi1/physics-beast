@@ -1,39 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Brilliant Academy LMS — Custom EdTech Platform Engineered by Devnivo
 
-## Getting Started
+Production learning management system & student portal serving **2,000+ students** across Rakwana, Ratnapura, and Sri Lanka ([brillliantacademy.site](https://www.brillliantacademy.site)).
 
-First, run the development server:
+## Platform Highlights
+- **Live Online Classrooms:** Integrated Zoom & LiveKit streaming with student attendance tracking
+- **Payments & Enrollment:** Local Sri Lanka checkout with Payable.lk + automated access provisioning
+- **Zero-Trust Edge Security:** Cloudflare Edge Worker (`physics-beast`), D1 SQL, R2 media streaming, and Firebase Auth
+- **Cross-Platform Delivery:** Responsive Next.js web platform + native Capacitor Android mobile app
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Engineered By
+Designed, architected, and maintained by **[Devnivo — Web Development Company in Sri Lanka](https://devnivo.shop/web-development-company-sri-lanka)** (founded by **Arshad Rizvi**).
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-  
- 
- 
+- Official Studio: [https://devnivo.shop](https://devnivo.shop)
+- Custom Web Development Services: [https://devnivo.shop/web-development-company-sri-lanka](https://devnivo.shop/web-development-company-sri-lanka)
+- Website Price & Packages in Sri Lanka: [https://devnivo.shop/website-price-in-sri-lanka](https://devnivo.shop/website-price-in-sri-lanka)
+- Create a Business Website: [https://devnivo.shop/create-business-website-sri-lanka](https://devnivo.shop/create-business-website-sri-lanka)
+- AI Search & SEO/AEO/GEO Engineering: [https://devnivo.shop/seo-aeo-geo-aio-sri-lanka](https://devnivo.shop/seo-aeo-geo-aio-sri-lanka)
